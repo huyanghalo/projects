@@ -1,0 +1,85 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  
+  <head>
+    
+      <meta charset="utf-8">
+      <title>Bokeh Plot</title>
+      
+      
+        
+          
+        
+        
+          
+        <script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-2.3.2.min.js" integrity="sha384-XypntL49z55iwGVUW4qsEu83zKL3XEcz0MjuGOQ9SlaaQ68X/g+k1FcioZi7oQAc" crossorigin="anonymous"></script>
+        <script type="text/javascript">
+            Bokeh.set_log_level("info");
+        </script>
+        
+      
+      
+    
+  </head>
+  
+  
+  <body>
+    
+      
+        
+          
+          
+            
+              <div class="bk-root" id="682c4dec-7c3d-4c5f-89f9-23d02c9ea649" data-root-id="1101"></div>
+            
+          
+        
+      
+      
+        <script type="application/json" id="1274">
+          {"fbdd9b75-be8c-4296-9660-d44be62ef933":{"defs":[],"roots":{"references":[{"attributes":{"below":[{"id":"1112"}],"center":[{"id":"1115"},{"id":"1119"},{"id":"1145"},{"id":"1147"}],"height":800,"left":[{"id":"1116"}],"renderers":[{"id":"1133"}],"title":{"id":"1102"},"toolbar":{"id":"1125"},"width":800,"x_range":{"id":"1104"},"x_scale":{"id":"1108"},"y_range":{"id":"1106"},"y_scale":{"id":"1110"}},"id":"1101","subtype":"Figure","type":"Plot"},{"attributes":{"ticks":[73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656,73.28565459102656]},"id":"1153","type":"FixedTicker"},{"attributes":{"axis":{"id":"1112"},"ticker":null},"id":"1115","type":"Grid"},{"attributes":{},"id":"1136","type":"BasicTickFormatter"},{"attributes":{"axis_label":" Fatality rate per 1m","formatter":{"id":"1151"},"major_label_policy":{"id":"1141"},"ticker":{"id":"1149"}},"id":"1116","type":"LogAxis"},{"attributes":{},"id":"1104","type":"DataRange1d"},{"attributes":{"axis":{"id":"1116"},"dimension":1,"ticker":null},"id":"1119","type":"Grid"},{"attributes":{"fill_color":{"field":"color"},"size":{"value":15},"x":{"field":"Infection_rate_per_1m"},"y":{"field":"Mortality_rate_per_1m"}},"id":"1131","type":"Circle"},{"attributes":{"source":{"id":"1100"},"text":{"field":"countriesAndTerritories"},"x":{"field":"Infection_rate_per_1m"},"x_offset":{"value":5},"y":{"field":"Mortality_rate_per_1m"},"y_offset":{"value":5}},"id":"1147","type":"LabelSet"},{"attributes":{"fill_alpha":{"value":0.1},"fill_color":{"field":"color"},"line_alpha":{"value":0.1},"size":{"value":15},"x":{"field":"Infection_rate_per_1m"},"y":{"field":"Mortality_rate_per_1m"}},"id":"1132","type":"Circle"},{"attributes":{"source":{"id":"1100"}},"id":"1134","type":"CDSView"},{"attributes":{},"id":"1106","type":"DataRange1d"},{"attributes":{"items":[{"id":"1146"}]},"id":"1145","type":"Legend"},{"attributes":{"overlay":{"id":"1124"}},"id":"1121","type":"BoxZoomTool"},{"attributes":{},"id":"1120","type":"PanTool"},{"attributes":{},"id":"1122","type":"ResetTool"},{"attributes":{"data_source":{"id":"1100"},"glyph":{"id":"1131"},"hover_glyph":null,"muted_glyph":null,"nonselection_glyph":{"id":"1132"},"view":{"id":"1134"}},"id":"1133","type":"GlyphRenderer"},{"attributes":{},"id":"1123","type":"SaveTool"},{"attributes":{"axis_label":" Mortality rate per 1m","formatter":{"id":"1136"},"major_label_policy":{"id":"1138"},"ticker":{"id":"1153"}},"id":"1112","type":"LinearAxis"},{"attributes":{"label":{"field":"continentExp"},"renderers":[{"id":"1133"}]},"id":"1146","type":"LegendItem"},{"attributes":{},"id":"1110","type":"LogScale"},{"attributes":{},"id":"1141","type":"AllLabels"},{"attributes":{"format":"0 a"},"id":"1151","type":"NumeralTickFormatter"},{"attributes":{},"id":"1142","type":"Selection"},{"attributes":{},"id":"1143","type":"UnionRenderers"},{"attributes":{"bottom_units":"screen","fill_alpha":0.5,"fill_color":"lightgrey","left_units":"screen","level":"overlay","line_alpha":1.0,"line_color":"black","line_dash":[4,4],"line_width":2,"right_units":"screen","syncable":false,"top_units":"screen"},"id":"1124","type":"BoxAnnotation"},{"attributes":{"text":" Infection rate per 1m (x) versus Fatality rate per 1m (y)"},"id":"1102","type":"Title"},{"attributes":{},"id":"1138","type":"AllLabels"},{"attributes":{"data":{"Case_fatality_rate":{"__ndarray__":"ojM7x+Wa9T8XGgqTsGcCQFmD42507QZA2l/rCs3tBEBTivSsAkUHQDbtqWczaQBAAAAAAAAAAADJVVkmScUnQNX928anev4/Dt5qmMisA0AksHAzAQb+P5aIJoV96RxAOAEsSVAmAUC/JVZ80NUNQHqs6ewAmBZA9wWLOFI5EUDZq6khvCXrPzALwSwEs/A/sXpYPaweBkAxa6Mq9zvVPynxM0r8jAJA6MXQeTF07j+QjqVMgl0BQE4yPqElX/g/8VyzOowyEUAWXuEVXuEVQGBqf6n9pRZAC1zgAhe4CEA5NaVeMRUIQOgDqmNvbfg/io1fEabv7z9q52DNEuPzPyufX85dEwBAypKOetunAkBTC/V1Aaz9P7rqwE2OVtI/GfDJ4TLgA0Au3/It3/LxP1HFeHowQ8U/TGcxncV09j/RFi6L/9DGP4KodGTPQPQ/JEmSJEmS7D+TlaxkJSv5P0KHT69iBs0/Q3sJ7SW09z+cqVdyBMPfP6QAkQJECtA/VIDkBRFqAkAAAAAAAAAAAA==","dtype":"float64","order":"little","shape":[50]},"Infection_rate_per_1m":{"__ndarray__":"ClAHAN24S0C5tbJys+5rQGnzabPDRmBAriDaX/dybUA0t9SIHC9pQMQIWZ/aDWdAoQlv2elAVEAtsjZBhqREQK/EWXHDCEhAusRwxhgHQEAtoRFc/mZYQA5hFB3X6kZAS0dzdDPmLkBmmntKwAohQAGiUyC6sDpA7KrXD2BvRkB4HDLjFqxrQPVecdATWytApLQpFZnbVUB25Y9LBScyQHguaoEvNFJAWn/6mIyhNkBrrMYRx1BCQBfZ+4rtAjBAeeG2YmssUED2AjS4DwNeQMcfQmb6xldATKeiKWYqP0CefSfwDTtOQFBwmWMAcy9AwlYC/F/QaEBlF5fhQ+8+QLcWX5bNrBpArGVXmawyM0AuxMXkiqJkQNTd7jkmvWRANYKZrbDaVkDY7ytzl0pjQHC02HNWNl5ATRlom7F9QED9gF5YGHVUQBy59E0FZlRAROByFD3zJ0CtQdHSPnAAQKvfq/LRNyFAHm1MuB6PKECG0JK2qOtCQECS/UQma0RAe2LqC+QpIkDdgM5rjS1GQA==","dtype":"float64","order":"little","shape":[50]},"Mortality_rate_per_1m":{"__ndarray__":"Ueud9CD15z9s/WhgW5AUQE8UV9uy2g1AUhmeO0unGECJLihq3HAXQC9D3uVlRA5AAAAAAAAAAABHJq6lqaATQDbuYLY7Te0/V4481kA66T9m7dvhQE79PynZU3bmgApA2hqPhkoy1T9hNHJWi1bUP/b/ObgUH/g/Ybe74t7p/j/GFkK7lQz+P9ptss3aRcI/jKQcn/FWA0CtQfyGE9auP75wTUz8A/s/vcFLLHGRyz+1PXw9wHHpPz0NVxjRN88/Bbf2j19ABkB2500GUkQaQI9AIb5pihVASqhHD8HQ7j9k0YeGHh/9P2FS2p+gus4/+nXqb8+y/z+XEEtsnpvYP8sM1RMZJ8E/hDciou6m3D/XPGPvuH0IQCgwwtnHbN4/5kpS+XorAkDFf8+eT7P7P3wWQpcKssk/Ps7xXzyg3T+sUX+GqqvCPyQEw29/hvA/TgDxOyFfuz8ui9WXnYygP8NIUhp4/ZM/ptH4BR9Jxz/3WLcHuwnIP0asaCiFM7o/I2mbjvfByj8AAAAAAAAAAA==","dtype":"float64","order":"little","shape":[50]},"cases":[75760,47161,42848,10550,10142,5996,5429,5267,5197,4676,3837,2684,2519,2306,2213,1974,1886,1533,1519,1507,1380,1366,1336,1313,1256,1170,1095,1068,1063,1048,1002,885,846,729,701,698,644,624,602,570,561,553,448,445,441,405,403,399,391,379],"color":["red","black","black","black","black","black","green","black","red","green","red","yellow","red","red","red","green","red","yellow","black","green","black","green","yellow","red","green","black","black","red","black","green","black","red","red","green","black","red","black","green","red","green","red","yellow","black","red","red","red","green","red","yellow","green"],"continentExp":["Asia","America","America","America","America","America","Europe","America","Asia","Europe","Asia","Africa","Asia","Asia","Asia","Europe","Asia","Africa","America","Europe","America","Europe","Africa","Asia","Europe","America","America","Asia","America","Europe","America","Asia","Asia","Europe","America","Asia","America","Europe","Asia","Europe","Asia","Africa","America","Asia","Asia","Asia","Europe","Asia","Africa","Europe"],"countriesAndTerritories":["India","Brazil","United_States_of_America","Argentina","Colombia","Peru","France","Mexico","Philippines","Russia","Iraq","South_Africa","Bangladesh","Indonesia","Iran","Ukraine","Israel","Ethiopia","Ecuador","Germany","Chile","Italy","Morocco","Turkey","Romania","Honduras","Bolivia","Saudi_Arabia","Guatemala","United_Kingdom","Costa_Rica","Nepal","Japan","Poland","Panama","Kuwait","Paraguay","Moldova","Palestine","Netherlands","Lebanon","Libya","Canada","Pakistan","South_Korea","Uzbekistan","Czechia","United_Arab_Emirates","Algeria","Switzerland"],"cum_cases":[75760,47161,42848,10550,10142,5996,5429,5267,5197,4676,3837,2684,2519,2306,2213,1974,1886,1533,1519,1507,1380,1366,1336,1313,1256,1170,1095,1068,1063,1048,1002,885,846,729,701,698,644,624,602,570,561,553,448,445,441,405,403,399,391,379],"dateRep":{"__ndarray__":"AADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3QgAAwGzTQndCAADAbNNCd0IAAMBs00J3Qg==","dtype":"float64","order":"little","shape":[50]},"day":[27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27,27],"deaths":[1023,1085,1228,276,295,123,0,626,99,115,72,194,54,86,125,85,16,16,42,5,32,13,29,20,54,64,62,33,32,16,10,11,17,17,13,2,16,7,1,8,1,7,4,7,1,6,2,1,9,0],"index":[16826,5048,37195,1280,7870,28250,12843,23298,28423,29642,17541,32648,2963,17066,17300,36388,18179,11957,10595,13814,7453,18417,24418,35906,29403,16243,4415,30908,15103,36790,8323,25071,18826,28660,27750,19896,28081,23531,27578,25299,20626,21132,6501,27342,32821,37758,9393,36555,403,34247],"mean_Case_fatality_rate":{"__ndarray__":"OcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQDnMWphxDgJAOcxamHEOAkA5zFqYcQ4CQA==","dtype":"float64","order":"little","shape":[50]},"mean_Infection_rate_per_1m":{"__ndarray__":"U5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQFOaMSpIUlJAU5oxKkhSUkBTmjEqSFJSQA==","dtype":"float64","order":"little","shape":[50]},"mean_Mortality_rate_per_1m":{"__ndarray__":"mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5P5hJ56YMfPk/mEnnpgx8+T+YSeemDHz5Pw==","dtype":"float64","order":"little","shape":[50]},"month":[8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8],"popData2019":{"__ndarray__":"AAAAV3hc1EEAAABeuCipQQAAANUhnbNBAAAAGGRahUEAAACY8wCIQQAAAOAfAX9BAAAAmEj0j0EAAACkl2qeQQAAADjqxplBAAAACKtjoUEAAADojr6CQQAAANg57ItBAAAAOsZvo0EAAAAfayGwQQAAAJSpxJNBAAAAWFH6hEEAAACg2T9gQQAAABy+uJpBAAAAkJ2RcEEAAAA0F8uTQQAAADD2EnJBAAAA0BvIjEEAAACwHmSBQQAAAKgejZNBAAAAoNuDckEAAABg2JZiQQAAAMCh9WVBAAAAiCtXgEEAAABAWsRwQQAAAECix49BAAAAQEJBU0EAAACwjEh7QQAAACzwPp5BAAAAYFobgkEAAAAA6jJQQQAAAEB5DFBBAAAAwIffWkEAAAAA/dhOQQAAAICrAFNBAAAAMEd7cEEAAABABydaQQAAAECb2llBAAAA8MbWgUEAAACKDNGpQQAAAEgXbYhBAAAAMC10f0EAAAAAGVBkQQAAAMDDomJBAAAA8H+HhEEAAADgIUxgQQ==","dtype":"float64","order":"little","shape":[50]},"year":[2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020,2020]},"selected":{"id":"1142"},"selection_policy":{"id":"1143"}},"id":"1100","type":"ColumnDataSource"},{"attributes":{},"id":"1108","type":"LinearScale"},{"attributes":{"active_multi":null,"tools":[{"id":"1120"},{"id":"1121"},{"id":"1122"},{"id":"1123"}]},"id":"1125","type":"Toolbar"},{"attributes":{"ticks":[1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622,1.5927855033556622]},"id":"1149","type":"FixedTicker"}],"root_ids":["1101"]},"title":"Bokeh Application","version":"2.3.2"}}
+        </script>
+        <script type="text/javascript">
+          (function() {
+            var fn = function() {
+              Bokeh.safely(function() {
+                (function(root) {
+                  function embed_document(root) {
+                    
+                  var docs_json = document.getElementById('1274').textContent;
+                  var render_items = [{"docid":"fbdd9b75-be8c-4296-9660-d44be62ef933","root_ids":["1101"],"roots":{"1101":"682c4dec-7c3d-4c5f-89f9-23d02c9ea649"}}];
+                  root.Bokeh.embed.embed_items(docs_json, render_items);
+                
+                  }
+                  if (root.Bokeh !== undefined) {
+                    embed_document(root);
+                  } else {
+                    var attempts = 0;
+                    var timer = setInterval(function(root) {
+                      if (root.Bokeh !== undefined) {
+                        clearInterval(timer);
+                        embed_document(root);
+                      } else {
+                        attempts++;
+                        if (attempts > 100) {
+                          clearInterval(timer);
+                          console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                        }
+                      }
+                    }, 10, root)
+                  }
+                })(window);
+              });
+            };
+            if (document.readyState != "loading") fn();
+            else document.addEventListener("DOMContentLoaded", fn);
+          })();
+        </script>
+    
+  </body>
+  
+</html>
